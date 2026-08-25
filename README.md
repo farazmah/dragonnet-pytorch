@@ -1,4 +1,5 @@
 
+
 Pytorch implementation of DragonNet from the paper:
 
 Shi, C., Blei, D. and Veitch, V., 2019. Adapting neural networks for the estimation of treatment effects. Advances in neural information processing systems, 32.
@@ -45,7 +46,7 @@ epochs: int, default=200
     Number training epochs
 batch_size: int, default=64
     Training batch size
-learning_rate: float, default=1e-3
+learning_rate: float, default=1e-5
     Learning rate
 data_loader_num_workers: int, default=4
     Number of workers for data loader
